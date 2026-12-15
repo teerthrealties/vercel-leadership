@@ -403,3 +403,9 @@
   .parallax { transform: none; }
   .magnetic { transform: none; }
 }
+
+
+/* Section */
+#main #values{
+	background-color: #f7f0e5;
+}
